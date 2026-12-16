@@ -38,7 +38,7 @@
     "hooks:install": "sh scripts/install-hooks.sh"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
